@@ -5,4 +5,4 @@
 
 ![](https://github.com/woodfantasy/EasyJapanese/blob/main/Preview.jpg)
 # 联系我们
-任何意见和建议，您可以邮件（woodfantasy@gmail.com）便捷地与我们联系。
+任何意见和建议，您可以邮件（woodfantasy@me.com）便捷地与我们联系。
